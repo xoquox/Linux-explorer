@@ -493,6 +493,11 @@ Paths...** on a drive, or edit `~/.w2k/drives.conf`. The Explorer toolbar's
 **Eject** menu is available inside folders as well. See
 [drive-letter configuration](docs/DRIVE-LETTERS.md) for examples and tests.
 
+The taskbar can be moved and resized with the mouse. Quick Launch and running
+programs have independent grips for changing their row and order. Task buttons
+fill available rows before becoming narrower; the column below Start remains
+clear. See [taskbar layout and mouse controls](docs/TASKBAR.md).
+
 ## Layout
 
     include/w2k.h    drawing primitives, system colours, fonts, icons, menus
